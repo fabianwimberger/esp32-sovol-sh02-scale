@@ -1,5 +1,7 @@
 # Design Notes
 
+[README](../README.md) · [Build guide](build.md) · **Design notes**
+
 Why the parts look the way they do, and what the design does not cover. Z positions are measured from the base floor and exclude the 2 mm pads.
 
 ## Load path
@@ -36,7 +38,7 @@ The screws have about 1 mm of play in the cell's holes. Lips on each pedestal fo
 
 The top is carried from two 24 mm seats 130 mm apart along its length and cantilevers only about 60 mm past each, so it is stiffer than the single-cell scale at the same plate depth. It is a 7.5 mm plate on a solid underside 5.5 mm deep that hangs inside the base and ends level with the top of the cells, with a channel over each cell. At this depth a solid section is the stiffest option: ribs would sag about twice as much.
 
-The cantilever is much shorter than on the single-cell scale, so the deck sags less for the same depth. Sag does not change the reading, since all weight still passes through the cells.
+Sag does not change the reading, since all weight still passes through the cells.
 
 ## Dimensions
 
@@ -60,5 +62,5 @@ The caps limit how far a board can lift (0.5 to 1.7 mm) instead of clamping it, 
 - **Two-spool capture.** The estimate is the total in the dryer, so removing one spool to print with reads as that spool being consumed; capture again after swapping one spool.
 - **Heat.** The electronics sit in the same enclosure as the cells, under a dryer. The gap, the floor openings and the USB notch let air through, but the cells' temperature under a long drying cycle has not been measured.
 - **Creep.** Printed seats relax under clamp force and warmth. Long-term drift has not been quantified.
-- **Tipping.** The SH02 is 283.5 mm tall and top-heavy. The base is 28 mm wider and 0 mm longer than the top, and the pads sit outside the dryer's feet, but a tall dryer still tips more easily than a flat one.
+- **Tipping.** The SH02 is 283.5 mm tall and top-heavy. The base is 28 mm wider than the top, and the pads sit outside the dryer's feet, but a tall dryer still tips more easily than a flat one.
 - **Not sealed.** The enclosure is open to dust and spills.
